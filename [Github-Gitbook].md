@@ -5,5 +5,5 @@
     目标：在自己的主页里建立一个文件夹，先学会怎么把这个文件夹拉到本地，再学会如何把本地的改动用代码推到github的主页里。就可以开始下一步了。  
 
 2. 学习gitbook.  
-[助教wiki](https://github.com/OpenMindClub/OMOOC.py/wiki)  
+[助教wiki](https://github.com/OpenMindClub/OMOOC.py/wiki/gitbook_double_push)  
 按照这个指南一步步走就可以了。  
