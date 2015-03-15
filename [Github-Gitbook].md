@@ -7,3 +7,6 @@
 2. 学习gitbook.  
 [助教wiki](https://github.com/OpenMindClub/OMOOC.py/wiki/gitbook_double_push)  
 按照这个指南一步步走就可以了。  
+
+[用 Github、Markdown 和 GitBook 写开源书](http://www.waylau.com/using-github-markdown-gitbook-write-open-source-books/)
+    这个是关于gitbook更详细的指南。  
